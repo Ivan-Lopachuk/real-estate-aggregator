@@ -1,8 +1,29 @@
 {
- "generated_utc": "2026-12-04T17:37:41+00:00",
+ "generated_utc": "2026-12-05T00:26:34+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22043825",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22043825",
+   "title": "Apartment · 1 спалень · Merelbeke",
+   "price": 825.0,
+   "price_previous": null,
+   "extra_costs": 50.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 1,
+   "living_area": 53.0,
+   "locality": "Merelbeke",
+   "postal_code": "9820",
+   "street": "Hundelgemsesteenweg",
+   "house_number": "570",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/dc4543e0-beb1-471a-bd0c-6be3c858c3dd/300x300/95aace61670aaf7b9a4610d76e17abaa.jpg",
+   "fiber_available": false,
+   "first_seen_utc": "2026-12-05T00:26:32+00:00"
+  },
   {
    "uid": "immoweb:22042579",
    "site": "immoweb",
