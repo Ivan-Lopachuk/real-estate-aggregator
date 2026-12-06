@@ -1,8 +1,71 @@
 {
- "generated_utc": "2026-12-06T14:57:03+00:00",
+ "generated_utc": "2026-12-06T22:14:48+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22045340",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22045340",
+   "title": "Apartment · 2 спалень · Gent",
+   "price": 925.0,
+   "price_previous": null,
+   "extra_costs": 0.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 2,
+   "living_area": 75.0,
+   "locality": "Gent",
+   "postal_code": "9000",
+   "street": "Sint-Lievenslaan",
+   "house_number": "140",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/19c32ee2-241d-4845-b9d0-afb0a8e29cdc/300x300/f9ac8ff862313a6a8720c8336b18b16c.jpg",
+   "fiber_available": false,
+   "first_seen_utc": "2026-12-06T22:14:10+00:00"
+  },
+  {
+   "uid": "immoweb:22045333",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22045333",
+   "title": "Apartment · 2 спалень · Gent",
+   "price": 1090.0,
+   "price_previous": null,
+   "extra_costs": null,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 2,
+   "living_area": 85.0,
+   "locality": "Gent",
+   "postal_code": "9000",
+   "street": "Raymonde De Larochelaan 28/bus 104",
+   "house_number": "28",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/fac51406-c48a-4cd7-b818-7e4cc442f749/300x300/08b0f30f75819f1eee9db8419a54b6af.jpg",
+   "fiber_available": true,
+   "first_seen_utc": "2026-12-06T22:14:10+00:00"
+  },
+  {
+   "uid": "immoweb:22045472",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22045472",
+   "title": "House · 1 спалень · Kortrijk",
+   "price": 675.0,
+   "price_previous": null,
+   "extra_costs": 0.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "house",
+   "bedrooms": 1,
+   "living_area": null,
+   "locality": "Kortrijk",
+   "postal_code": "8500",
+   "street": "Overleiestraat",
+   "house_number": "13",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/3e0975f6-56d2-4661-85ee-6ad9760cfbf3/300x300/06ee88fe2c6f7d721a05da448192442a.jpg",
+   "fiber_available": true,
+   "first_seen_utc": "2026-12-06T22:13:09+00:00"
+  },
   {
    "uid": "immoweb:22044272",
    "site": "immoweb",
@@ -1540,7 +1603,13 @@
    "house_number": "5",
    "photo_url": "https://media-resize.immowebstatic.be/classifieds/27c753fa-bac8-43ca-9e1c-efc50c3c6bae/300x300/f7028bf2a4a4062471cf1c8747e536a2.jpg",
    "fiber_available": true,
-   "first_seen_utc": "2026-11-20T16:33:17+00:00"
+   "first_seen_utc": "2026-11-20T16:33:17+00:00",
+   "also_on": [
+    {
+     "site": "immovlan",
+     "url": "https://immovlan.be/en/detail/apartment/for-rent/9000/gent/rbx57706"
+    }
+   ]
   },
   {
    "uid": "immoweb:21959128",
