@@ -1,8 +1,92 @@
 {
- "generated_utc": "2026-12-07T03:55:41+00:00",
+ "generated_utc": "2026-12-07T14:31:35+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22045724",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22045724",
+   "title": "Apartment · 1 спалень · Wondelgem",
+   "price": 750.0,
+   "price_previous": null,
+   "extra_costs": 25.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 1,
+   "living_area": 52.0,
+   "locality": "Wondelgem",
+   "postal_code": "9032",
+   "street": "Evergemsesteenweg",
+   "house_number": "38",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/872e44a1-f8a1-48dd-b557-fa1fef4be0db/300x300/53ebfe9134dc078d14c835b56a4214a3.jpg",
+   "fiber_available": true,
+   "first_seen_utc": "2026-12-07T14:31:30+00:00"
+  },
+  {
+   "uid": "immoweb:22045792",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22045792",
+   "title": "Apartment · 3 спалень · Gent",
+   "price": 1050.0,
+   "price_previous": null,
+   "extra_costs": 0.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 3,
+   "living_area": null,
+   "locality": "Gent",
+   "postal_code": "9000",
+   "street": "Zwijnaardsesteenweg",
+   "house_number": "62",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/cadb6abe-40b0-4532-96e0-fbc19908fd0d/300x300/98ee8759c7edee6dc7e8af62538b4d66.jpg",
+   "fiber_available": true,
+   "first_seen_utc": "2026-12-07T14:30:50+00:00"
+  },
+  {
+   "uid": "immoweb:22046978",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22046978",
+   "title": "Apartment · 1 спалень · Gent",
+   "price": 765.0,
+   "price_previous": null,
+   "extra_costs": null,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 1,
+   "living_area": 55.0,
+   "locality": "Gent",
+   "postal_code": "9000",
+   "street": "Justus de Harduwijnlaan",
+   "house_number": "17",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/b543e413-e854-46f4-9ddd-b7307fcc3b65/300x300/d133d9cd3c8f9aa8c821b208b7ce0b5c.jpg",
+   "fiber_available": true,
+   "first_seen_utc": "2026-12-07T14:29:36+00:00"
+  },
+  {
+   "uid": "immoweb:22046115",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22046115",
+   "title": "Apartment · 1 спалень · Gent",
+   "price": 750.0,
+   "price_previous": null,
+   "extra_costs": null,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 1,
+   "living_area": 36.0,
+   "locality": "Gent",
+   "postal_code": "9000",
+   "street": "Contributiestraat",
+   "house_number": "1",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/4b3ab58d-f043-4cbf-ad48-70d8346bd6ea/300x300/774b04deae11679e13f65f3bc3a6f28f.jpg",
+   "fiber_available": true,
+   "first_seen_utc": "2026-12-07T14:29:36+00:00"
+  },
   {
    "uid": "immoweb:22045551",
    "site": "immoweb",
@@ -6110,7 +6194,13 @@
    "house_number": "27",
    "photo_url": "https://media-resize.immowebstatic.be/classifieds/e49a4f0c-8d2a-4e4e-b72d-46506410ac1b/300x300/54112920bfce7ffa72b0d44e93dd3cac.jpg",
    "fiber_available": true,
-   "first_seen_utc": "2026-10-11T06:40:55+00:00"
+   "first_seen_utc": "2026-10-11T06:40:55+00:00",
+   "also_on": [
+    {
+     "site": "immovlan",
+     "url": "https://immovlan.be/en/detail/apartment/for-rent/9000/gent/rbx58561"
+    }
+   ]
   },
   {
    "uid": "immoweb:21905754",
@@ -11610,27 +11700,6 @@
    "photo_url": "https://media-resize.immowebstatic.be/classifieds/c9dc0fc4-a914-436e-b653-fabb3d021377/300x300/c158ef4765f232f05273894800743a86.jpg",
    "fiber_available": true,
    "first_seen_utc": "2026-09-08T16:05:44+00:00"
-  },
-  {
-   "uid": "immoweb:21823891",
-   "site": "immoweb",
-   "url": "https://www.immoweb.be/en/classified/21823891",
-   "title": "Apartment · 1 спалень · Gent",
-   "price": 775.0,
-   "price_previous": null,
-   "extra_costs": 0.0,
-   "currency": "EUR",
-   "transaction": "rent",
-   "property_type": "apartment",
-   "bedrooms": 1,
-   "living_area": null,
-   "locality": "Gent",
-   "postal_code": "9000",
-   "street": "Meerstraat",
-   "house_number": "40",
-   "photo_url": "https://media-resize.immowebstatic.be/classifieds/28bd6921-868d-42b4-9d11-6b1eb7b8d433/300x300/6810b8b800e56de64c67682c37a6965e.jpg",
-   "fiber_available": true,
-   "first_seen_utc": "2026-09-08T12:07:07+00:00"
   }
  ]
 }
