@@ -1,8 +1,50 @@
 {
- "generated_utc": "2026-12-11T10:46:30+00:00",
+ "generated_utc": "2026-12-12T03:55:13+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22061499",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22061499",
+   "title": "Apartment · 2 спалень · Mechelen",
+   "price": 1050.0,
+   "price_previous": null,
+   "extra_costs": 0.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 2,
+   "living_area": null,
+   "locality": "Mechelen",
+   "postal_code": "2800",
+   "street": "Brusselsesteenweg",
+   "house_number": "395",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/f2b8c056-807a-4afc-baf4-df69f072485b/300x300/80e31c9860ce6425e6f3b2d413f02e87.jpg",
+   "fiber_available": false,
+   "first_seen_utc": "2026-12-12T03:54:35+00:00"
+  },
+  {
+   "uid": "immoweb:21826250",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/21826250",
+   "title": "Apartment · 1 спалень · Gent",
+   "price": 800.0,
+   "price_previous": null,
+   "extra_costs": 125.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 1,
+   "living_area": 35.0,
+   "locality": "Gent",
+   "postal_code": "9000",
+   "street": "Meerhem",
+   "house_number": "44",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/a982a6e6-6745-4d65-9825-4be654fa5088/300x300/002dbafda2d96913f69c7faf1a9ee067.jpg",
+   "fiber_available": false,
+   "first_seen_utc": "2026-12-12T03:53:20+00:00"
+  },
   {
    "uid": "immoweb:22059292",
    "site": "immoweb",
@@ -3317,8 +3359,8 @@
    "site": "immoweb",
    "url": "https://www.immoweb.be/en/classified/21971156",
    "title": "Apartment · 2 спалень · Lier",
-   "price": 925.0,
-   "price_previous": null,
+   "price": 895.0,
+   "price_previous": 925.0,
    "extra_costs": 140.0,
    "currency": "EUR",
    "transaction": "rent",
@@ -6257,6 +6299,10 @@
    "fiber_available": true,
    "first_seen_utc": "2026-10-15T12:20:54+00:00",
    "also_on": [
+    {
+     "site": "immovlan",
+     "url": "https://immovlan.be/en/detail/apartment/for-rent/9000/gent/vbf02504"
+    },
     {
      "site": "immovlan",
      "url": "https://immovlan.be/en/detail/ground-floor/for-rent/9000/gent/rbx36659"
@@ -11803,54 +11849,6 @@
    "photo_url": "https://media-resize.immowebstatic.be/classifieds/c9f9c149-fe5b-4dca-bab3-0df08ae5cc6c/300x300/912269ec9e5e1f0bfe67aa199f9f5c81.jpg",
    "fiber_available": false,
    "first_seen_utc": "2026-09-13T11:05:21+00:00"
-  },
-  {
-   "uid": "immoweb:21836255",
-   "site": "immoweb",
-   "url": "https://www.immoweb.be/en/classified/21836255",
-   "title": "Apartment · 1 спалень · Gent",
-   "price": 790.0,
-   "price_previous": null,
-   "extra_costs": null,
-   "currency": "EUR",
-   "transaction": "rent",
-   "property_type": "apartment",
-   "bedrooms": 1,
-   "living_area": 55.0,
-   "locality": "Gent",
-   "postal_code": "9000",
-   "street": "Wilderoosstraat",
-   "house_number": "50",
-   "photo_url": "https://media-resize.immowebstatic.be/classifieds/d526df4e-c5cd-4ef3-9b4b-af917608a7bf/300x300/150f7b230ce24a03d8ef1afa49153bfc.jpg",
-   "fiber_available": true,
-   "first_seen_utc": "2026-09-12T13:04:57+00:00"
-  },
-  {
-   "uid": "immoweb:21836211",
-   "site": "immoweb",
-   "url": "https://www.immoweb.be/en/classified/21836211",
-   "title": "Apartment · 1 спалень · Gent",
-   "price": 700.0,
-   "price_previous": null,
-   "extra_costs": 50.0,
-   "currency": "EUR",
-   "transaction": "rent",
-   "property_type": "apartment",
-   "bedrooms": 1,
-   "living_area": 36.0,
-   "locality": "Gent",
-   "postal_code": "9000",
-   "street": "Jules Boulinstraat",
-   "house_number": "10 E",
-   "photo_url": "https://media-resize.immowebstatic.be/classifieds/60fcda5b-3a57-4f6a-b746-7c0b9d8a2add/300x300/b51b4dd706804ab46f97ed1d4b084b50.jpg",
-   "fiber_available": true,
-   "first_seen_utc": "2026-09-12T12:06:17+00:00",
-   "also_on": [
-    {
-     "site": "immovlan",
-     "url": "https://immovlan.be/en/detail/apartment/for-rent/9000/gent/rbx26544"
-    }
-   ]
   }
  ]
 }
