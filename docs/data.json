@@ -1,8 +1,29 @@
 {
- "generated_utc": "2026-12-16T23:40:34+00:00",
+ "generated_utc": "2026-12-17T04:03:21+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22070722",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22070722",
+   "title": "Apartment · 1 спалень · GENT",
+   "price": 775.0,
+   "price_previous": null,
+   "extra_costs": null,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 1,
+   "living_area": 52.0,
+   "locality": "GENT",
+   "postal_code": "9000",
+   "street": "Sint-Coletastraat",
+   "house_number": "3",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/c5abcad9-7d01-4ac5-a275-97c2427a9b76/300x300/52cb7a15df3cd3a86aba8c04f5a44102.jpg",
+   "fiber_available": true,
+   "first_seen_utc": "2026-12-17T04:01:26+00:00"
+  },
   {
    "uid": "immoweb:22069959",
    "site": "immoweb",
