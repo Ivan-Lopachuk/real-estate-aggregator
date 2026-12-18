@@ -1,8 +1,29 @@
 {
- "generated_utc": "2026-12-18T01:07:46+00:00",
+ "generated_utc": "2026-12-18T07:36:11+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22073464",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22073464",
+   "title": "Apartment · 2 спалень · SINT-DENIJS-WESTREM",
+   "price": 730.0,
+   "price_previous": null,
+   "extra_costs": 550.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 2,
+   "living_area": 88.0,
+   "locality": "SINT-DENIJS-WESTREM",
+   "postal_code": "9051",
+   "street": "Derbystraat",
+   "house_number": "238",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/d85c26d1-193b-4b3f-898f-d880ce335dac/300x300/4ee682da8e9c9a5edbab939773f0d071.jpg",
+   "fiber_available": null,
+   "first_seen_utc": "2026-12-18T07:36:08+00:00"
+  },
   {
    "uid": "immoweb:22073117",
    "site": "immoweb",
