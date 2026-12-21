@@ -1,8 +1,29 @@
 {
- "generated_utc": "2026-12-20T22:03:00+00:00",
+ "generated_utc": "2026-12-21T01:46:32+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22076591",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22076591",
+   "title": "House · 2 спалень · Lier",
+   "price": 950.0,
+   "price_previous": null,
+   "extra_costs": null,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "house",
+   "bedrooms": 2,
+   "living_area": 105.0,
+   "locality": "Lier",
+   "postal_code": "2500",
+   "street": "Molenlaan",
+   "house_number": "2",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/1a6bddf6-db10-44c2-98fa-3b3cf316b8ee/300x300/c1b107e881346bfc36e7222cc2720325.jpg",
+   "fiber_available": false,
+   "first_seen_utc": "2026-12-21T01:46:30+00:00"
+  },
   {
    "uid": "immoweb:22076312",
    "site": "immoweb",
