@@ -1,8 +1,29 @@
 {
- "generated_utc": "2026-12-23T21:45:32+00:00",
+ "generated_utc": "2026-12-24T02:08:40+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22082658",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22082658",
+   "title": "Apartment · 2 спалень · Melle",
+   "price": 810.0,
+   "price_previous": null,
+   "extra_costs": 120.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 2,
+   "living_area": 1220.0,
+   "locality": "Melle",
+   "postal_code": "9090",
+   "street": "Gontrode Heirweg",
+   "house_number": "233",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/475f10d8-9686-41ce-82bb-4b4047d89347/300x300/9bc0491b544a842e605399822d13abaa.jpg",
+   "fiber_available": false,
+   "first_seen_utc": "2026-12-24T02:08:35+00:00"
+  },
   {
    "uid": "immoweb:22060314",
    "site": "immoweb",
