@@ -1,8 +1,29 @@
 {
- "generated_utc": "2026-12-24T09:43:54+00:00",
+ "generated_utc": "2026-12-24T16:59:18+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22082899",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22082899",
+   "title": "Apartment · 2 спалень · Gent",
+   "price": 925.0,
+   "price_previous": null,
+   "extra_costs": 200.0,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "apartment",
+   "bedrooms": 2,
+   "living_area": 85.0,
+   "locality": "Gent",
+   "postal_code": "9000",
+   "street": "Rozier",
+   "house_number": "2",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/bfd4b361-b445-4ed4-8b61-eba1b1ace2ee/300x300/96923a255564dd131c5dce69bd605380.jpg",
+   "fiber_available": true,
+   "first_seen_utc": "2026-12-24T16:58:41+00:00"
+  },
   {
    "uid": "immoweb:22082813",
    "site": "immoweb",
@@ -12083,27 +12104,6 @@
    "photo_url": "https://media-resize.immowebstatic.be/classifieds/ab728295-72fa-48bd-b6fc-cc82fe8caaa4/300x300/83639695b13615a6b23e84ac0bc09793.jpg",
    "fiber_available": null,
    "first_seen_utc": "2026-09-27T08:05:18+00:00"
-  },
-  {
-   "uid": "immoweb:21868804",
-   "site": "immoweb",
-   "url": "https://www.immoweb.be/en/classified/21868804",
-   "title": "Apartment · 1 спалень · Kortrijk",
-   "price": 700.0,
-   "price_previous": null,
-   "extra_costs": 70.0,
-   "currency": "EUR",
-   "transaction": "rent",
-   "property_type": "apartment",
-   "bedrooms": 1,
-   "living_area": 49.0,
-   "locality": "Kortrijk",
-   "postal_code": "8500",
-   "street": "Meersstraat",
-   "house_number": "20",
-   "photo_url": "https://media-resize.immowebstatic.be/classifieds/658088a2-132d-4639-8880-272181c5a4af/300x300/144ca457b0a9666b7b09921bfa9e55c2.jpg",
-   "fiber_available": true,
-   "first_seen_utc": "2026-09-25T13:07:43+00:00"
   }
  ]
 }
