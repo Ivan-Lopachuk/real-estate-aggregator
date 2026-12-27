@@ -1,8 +1,29 @@
 {
- "generated_utc": "2026-12-27T03:41:14+00:00",
+ "generated_utc": "2026-12-27T10:54:11+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
+  {
+   "uid": "immoweb:22084241",
+   "site": "immoweb",
+   "url": "https://www.immoweb.be/en/classified/22084241",
+   "title": "House · 2 спалень · Lier",
+   "price": 995.0,
+   "price_previous": null,
+   "extra_costs": null,
+   "currency": "EUR",
+   "transaction": "rent",
+   "property_type": "house",
+   "bedrooms": 2,
+   "living_area": 160.0,
+   "locality": "Lier",
+   "postal_code": "2500",
+   "street": "Lispersteenweg",
+   "house_number": "243",
+   "photo_url": "https://media-resize.immowebstatic.be/classifieds/6a7eacc8-6280-4f6a-b16b-b8a9900ccb0f/300x300/ca22474502f1d8c403af6926924503b7.jpg",
+   "fiber_available": false,
+   "first_seen_utc": "2026-12-27T10:53:36+00:00"
+  },
   {
    "uid": "immoweb:22083936",
    "site": "immoweb",
@@ -12150,27 +12171,6 @@
      "url": "https://immovlan.be/en/detail/ground-floor/for-rent/8500/kortrijk/rbw30065"
     }
    ]
-  },
-  {
-   "uid": "immoweb:21872096",
-   "site": "immoweb",
-   "url": "https://www.immoweb.be/en/classified/21872096",
-   "title": "Apartment · 1 спалень · Gent",
-   "price": 685.0,
-   "price_previous": null,
-   "extra_costs": 0.0,
-   "currency": "EUR",
-   "transaction": "rent",
-   "property_type": "apartment",
-   "bedrooms": 1,
-   "living_area": null,
-   "locality": "Gent",
-   "postal_code": "9000",
-   "street": "Trekweg",
-   "house_number": "60",
-   "photo_url": "https://media-resize.immowebstatic.be/classifieds/dc2e54f8-16a4-42e5-9b1c-2054ad80600e/300x300/57757ee6451afcf2ba64695469968285.jpg",
-   "fiber_available": null,
-   "first_seen_utc": "2026-09-28T08:07:38+00:00"
   }
  ]
 }
