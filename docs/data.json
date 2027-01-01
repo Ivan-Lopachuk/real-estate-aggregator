@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T01:04:31+00:00",
+ "generated_utc": "2027-01-01T09:05:42+00:00",
  "search_summary": "оренда · 600–800 € · 1 спалень · від 35 м² · Gent, Kortrijk",
  "recent_days": 90,
  "listings": [
@@ -5067,7 +5067,13 @@
    "house_number": "127",
    "photo_url": "https://media-resize.immowebstatic.be/classifieds/dc420564-7714-4221-8927-5f0e5c6a6563/300x300/78183ee2bba2ed13a747de9586e73beb.jpg",
    "fiber_available": true,
-   "first_seen_utc": "2026-11-02T11:53:27+00:00"
+   "first_seen_utc": "2026-11-02T11:53:27+00:00",
+   "also_on": [
+    {
+     "site": "immovlan",
+     "url": "https://immovlan.be/en/detail/apartment/for-rent/9000/gent/vbf06710"
+    }
+   ]
   },
   {
    "uid": "immoweb:21958721",
